@@ -16,7 +16,6 @@ Amžiaus apribojimai: PG; N-7; N-13; N-16; N-18
 
 ***
 
-
-![](https://imgur.com/a/yXkLbEF)
+![](https://i.imgur.com/EQFcem3.png)
 
 
